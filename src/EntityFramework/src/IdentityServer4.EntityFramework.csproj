@@ -1,12 +1,13 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <PackageId>Cnblogs.IdentityServer4.EntityFramework</PackageId>
-    <TargetFrameworks>net7.0</TargetFrameworks>
-
+    <TargetFrameworks>net8.0</TargetFrameworks>
+    
+    <PackageId>EDK.IdentityServer4.EntityFramework</PackageId>
     <Description>EntityFramework persistence layer for IdentityServer4</Description>
-    <Authors>Brock Allen;Dominick Baier;Scott Brady</Authors>
+    <Authors>Eduka Dev</Authors>   
     <AssemblyName>IdentityServer4.EntityFramework</AssemblyName>
+    
     <PackageTags>OAuth2;OAuth 2.0;OpenID Connect;Security;Identity;IdentityServer;EntityFramework</PackageTags>
     <PackageIcon>icon.jpg</PackageIcon>
     <PackageProjectUrl>https://github.com/cnblogs/IdentityServer4</PackageProjectUrl>
@@ -33,9 +34,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Cnblogs.IdentityServer4" />
-    <PackageReference Include="Cnblogs.IdentityServer4.EntityFramework.Storage" />
+    <PackageReference Include="EDK.IdentityServer4" />
+    <PackageReference Include="EDK.IdentityServer4.EntityFramework.Storage" />
     
     <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="_Nuget\" />
   </ItemGroup>
 </Project>
