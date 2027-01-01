@@ -3,7 +3,7 @@
 
 
 using Duende.IdentityModel.Client;
-using FluentAssertions;
+using AwesomeAssertions;
 using IdentityServer4;
 using IdentityServer4.Configuration;
 using IdentityServer4.Extensions;

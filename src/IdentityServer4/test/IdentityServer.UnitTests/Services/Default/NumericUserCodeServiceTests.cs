@@ -1,4 +1,4 @@
-using FluentAssertions;
+using AwesomeAssertions;
 using IdentityServer4.Services;
 using System.Threading.Tasks;
 using Xunit;

@@ -4,7 +4,7 @@
 
 using System;
 using System.Linq;
-using Duende.IdentityModel;
+using IdentityModel;
 using IdentityServer4.KeyManagement.EntityFramework;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.DataProtection;
