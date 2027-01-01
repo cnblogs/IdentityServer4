@@ -6,7 +6,7 @@ using System;
 using System.Linq;
 using System.Security.Claims;
 using System.Threading.Tasks;
-using FluentAssertions;
+using AwesomeAssertions;
 using Duende.IdentityModel;
 using IdentityServer.UnitTests.Common;
 using IdentityServer4;

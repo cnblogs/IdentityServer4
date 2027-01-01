@@ -3,7 +3,7 @@
 
 
 using Duende.IdentityModel.Client;
-using FluentAssertions;
+using AwesomeAssertions;
 using IdentityServer.IntegrationTests.Endpoints.Introspection.Setup;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.TestHost;

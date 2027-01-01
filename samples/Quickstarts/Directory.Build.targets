@@ -1,11 +1,11 @@
 <Project>
 
     <PropertyGroup>
-        <AspNetVersion>9.0.4</AspNetVersion>
+        <AspNetVersion>11.0.1</AspNetVersion>
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Update="Duende.IdentityModel" Version="7.0.0" />
+        <PackageReference Update="Duende.IdentityModel" Version="7.1.0" />
         <PackageReference Update="Cnblogs.IdentityServer4" Version="4.3.0" />
         <PackageReference Update="Cnblogs.IdentityServer4.EntityFramework" Version="4.3.0" />
         <PackageReference Update="Cnblogs.IdentityServer4.AspNetIdentity" Version="4.3.0" />
@@ -16,8 +16,8 @@
         <PackageReference Update="Microsoft.EntityFrameworkCore.SqlServer" Version="$(AspNetVersion)" />
         <PackageReference Update="Microsoft.EntityFrameworkCore.Design" Version="$(AspNetVersion)" />
 
-        <PackageReference Update="System.IdentityModel.Tokens.Jwt" Version="8.9.0" />
+        <PackageReference Update="System.IdentityModel.Tokens.Jwt" Version="8.26.0" />
 
-        <PackageReference Update="Serilog.AspNetCore" Version="9.0.0" />
+        <PackageReference Update="Serilog.AspNetCore" Version="11.0.1" />
     </ItemGroup>
 </Project>
